@@ -56,7 +56,7 @@ macOS 13 及以上，推荐[官方鼠须管 1.1.2](https://github.com/rime/squir
 使用我提供的原始 ZIP，或从项目的 GitHub Release 下载
 https://github.com/on-the-roof/squirrel-paper-seasons/releases/download/v1.0.0/paper-seasons-sakura-1.0.0.zip
 先核对 SHA-256，必须与下列值一致，校验失败就停止。
-33f93e9c075df390eb5f223de1ee7f885712d175bdf08cca118f4d91eb0432c5
+0337cc1a50c0bec0d060f6c9565d820ff3f4417d4572e180605bf0df6314a2ee
 
 1. 确认 macOS 13 及以上、鼠须管支持 Lua、用户文件夹和当前方案 ID。解压到临时目录，阅读 INSTALL.md，检查 Lua 和配置。只执行本次安装，不上传个人文件，不读取词库内容。
 2. 列出改动范围，先把将修改的文件备份到用户文件夹外，记录新增项。保留现有方案、个人词库、快捷键、编号和其他过滤器，不改 build/ 或鼠须管程序。
@@ -75,7 +75,7 @@ https://github.com/on-the-roof/squirrel-paper-seasons/releases/download/v1.0.0/p
 使用我提供的原始 ZIP，或从项目的 GitHub Release 下载
 https://github.com/on-the-roof/squirrel-paper-seasons/releases/download/v1.0.0/paper-seasons-fuji-1.0.0.zip
 先核对 SHA-256，必须与下列值一致，校验失败就停止。
-165193c713db2dc278ffc041e4643f63290ac6a43a6f2ac0f43e7a1086938ed1
+1e07042998d6e1905c86ca5b4ff4dfcc045ee5abcc2d67635594867ff0879e38
 
 1. 确认 macOS 13 及以上、鼠须管支持 Lua、用户文件夹和当前方案 ID。解压到临时目录，阅读 INSTALL.md，检查 Lua 和配置。只执行本次安装，不上传个人文件，不读取词库内容。
 2. 列出改动范围，先把将修改的文件备份到用户文件夹外，记录新增项。保留现有方案、个人词库、快捷键、编号和其他过滤器，不改 build/ 或鼠须管程序。
@@ -94,7 +94,7 @@ https://github.com/on-the-roof/squirrel-paper-seasons/releases/download/v1.0.0/p
 使用我提供的原始 ZIP，或从项目的 GitHub Release 下载
 https://github.com/on-the-roof/squirrel-paper-seasons/releases/download/v1.0.0/paper-seasons-duo-1.0.0.zip
 先核对 SHA-256，必须与下列值一致，校验失败就停止。
-b0f9a1f9a7461055b8ec1444208a9a70e573283b0c35c440201f7a9b9ce32fef
+b764e6dc2188aaf309bfe7c75b7849ff32388e4ef993fc1216ab3a520909269a
 
 1. 确认 macOS 13 及以上、鼠须管支持 Lua、用户文件夹和当前方案 ID。解压到临时目录，阅读 INSTALL.md，检查 Lua 和配置。只执行本次安装，不上传个人文件，不读取词库内容。
 2. 列出改动范围，先把将修改的文件备份到用户文件夹外，记录新增项。保留现有方案、个人词库、快捷键、编号和其他过滤器，不改 build/ 或鼠须管程序。
