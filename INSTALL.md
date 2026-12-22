@@ -1,6 +1,6 @@
 # 安装「紙上四時」
 
-[返回主题首页](README.md) · [交给 AI 安装](README.md#a-交给-ai-安装)
+[返回主题首页](README.md) · [交给 AI 安装](README.md#a-交给-ai-安装) · [网页版指南](https://ontheroof.me/rime-themes/paper-seasons/install)
 
 macOS 13 及以上，推荐官方鼠须管 1.1.2。只需选一个[主题包](README.md#获取主题)。如果想随时切换，选择双主题包。
 

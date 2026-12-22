@@ -8,7 +8,7 @@
 
 **紙上四時 · Paper Seasons** 是为 macOS [鼠须管（Squirrel）](https://github.com/rime/squirrel) 设计的水彩皮肤。移动选词，樱花或雪山跟着走。按下空格，留下的只有文字。
 
-[获取主题](#获取主题) · [安装与恢复](INSTALL.md)
+[在线试写](https://ontheroof.me/rime-themes/paper-seasons/#try) · [获取主题](#获取主题) · [安装与恢复](INSTALL.md)
 
 <details>
 <summary>展开看候选栏细节 · 单字与词组</summary>
