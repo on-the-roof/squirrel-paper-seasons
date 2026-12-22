@@ -1,0 +1,8 @@
+.DS_Store
+*.zip
+# Keep external fonts out of the repository.
+*.[ot]tf
+*.[ot]tc
+*.woff*
+!RimeMotifHanami-Regular.ttf
+!RimeMotifAsahi-Regular.ttf
