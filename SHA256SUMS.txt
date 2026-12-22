@@ -1,0 +1,3 @@
+33f93e9c075df390eb5f223de1ee7f885712d175bdf08cca118f4d91eb0432c5  paper-seasons-sakura-1.0.0.zip
+165193c713db2dc278ffc041e4643f63290ac6a43a6f2ac0f43e7a1086938ed1  paper-seasons-fuji-1.0.0.zip
+b0f9a1f9a7461055b8ec1444208a9a70e573283b0c35c440201f7a9b9ce32fef  paper-seasons-duo-1.0.0.zip

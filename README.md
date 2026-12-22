@@ -1,21 +1,25 @@
-![纸上四时 · 花信。樱枝下，选中的候选词旁落着一朵樱花。](assets/sakura-cover.png)
+![紙上四時 · 花信，选中的词旁落着一朵樱花](assets/sakura-cover.png)
 
-**纸上四时 · Paper Seasons** 是一组为 macOS [鼠须管](https://github.com/rime/squirrel) 设计的横排主题。移动选词时，樱花或雪山会跟着选中的词走。按下空格，写进正文的只有文字。
+**花信 · Sakura**　把春天留在字旁。
 
-[下载主题](https://github.com/on-the-roof/squirrel-paper-seasons/releases) · [安装与恢复](INSTALL.md) · [字体与授权](FONT-NOTICES.md)
+![紙上四時 · 雪见，富士山映在湖面](assets/fuji-cover.png)
 
-![纸上四时 · 雪见。富士山映在湖面，选中的候选词下有一座小雪山。](assets/fuji-cover.png)
+**雪见 · Mt. Fuji**　把富士山藏进字里。
+
+**紙上四時 · Paper Seasons** 是为 macOS [鼠须管（Squirrel）](https://github.com/rime/squirrel) 设计的水彩皮肤。移动选词，樱花或雪山跟着走。按下空格，留下的只有文字。
+
+[获取主题](#获取主题) · [安装与恢复](INSTALL.md)
 
 <details>
 <summary>展开看候选栏细节 · 单字与词组</summary>
 
-**花信**　樱花
+**花信**　樱花 · 胭脂红 `#A14053` · 思源宋体 SC 18 pt
 
 <img src="assets/sakura-single.png" width="405" alt="花信单字间距">
 
 <img src="assets/sakura.png" width="495" alt="花信选中第三个词「樱花」">
 
-**雪见**　富士山
+**雪见**　富士山 · 靛青蓝 `#284867` · 思源宋体 SC 18 pt
 
 <img src="assets/fuji-single.png" width="430" alt="雪见单字间距">
 
@@ -25,51 +29,102 @@
 
 </details>
 
-## 下载与安装
+## 获取主题
 
-在 [Releases](https://github.com/on-the-roof/squirrel-paper-seasons/releases) 的 Assets 中选一个 ZIP。想在两款之间切换，下载双主题合集即可。
+macOS 13 及以上，推荐[官方鼠须管 1.1.2](https://github.com/rime/squirrel/releases/tag/1.1.2)。两款都用白底横排，深色外观下也保持白底。
 
-| 主题 | 1.0.0 下载文件 | 配色 ID |
+| 主题包 | 包含内容 | 下载 v1.0.0 |
 | --- | --- | --- |
-| 花信 · Sakura | `paper-seasons-sakura-1.0.0.zip` | `paper_sakura` |
-| 雪见 · Mt. Fuji | `paper-seasons-fuji-1.0.0.zip` | `paper_fuji` |
-| 双主题合集 | `paper-seasons-duo-1.0.0.zip` | 默认花信 |
+| 花信 | 樱花 · 胭脂红 | [下载 ZIP · 96 KiB](https://github.com/on-the-roof/squirrel-paper-seasons/releases/download/v1.0.0/paper-seasons-sakura-1.0.0.zip) |
+| 雪见 | 富士山 · 靛青蓝 | [下载 ZIP · 87 KiB](https://github.com/on-the-roof/squirrel-paper-seasons/releases/download/v1.0.0/paper-seasons-fuji-1.0.0.zip) |
+| 双主题包 | 花信与雪见，默认花信 | [下载 ZIP · 175 KiB](https://github.com/on-the-roof/squirrel-paper-seasons/releases/download/v1.0.0/paper-seasons-duo-1.0.0.zip) |
 
-从鼠须管菜单打开「用户文件夹」，先把准备修改的文件备份到目录外。**已有配置请合并，保留原来的输入方案、快捷键和过滤器。**
+[版本信息](https://github.com/on-the-roof/squirrel-paper-seasons/releases/tag/v1.0.0) · [SHA-256 校验清单](SHA256SUMS.txt)
 
-1. 双击安装包内 `fonts/` 下的装饰字体。将 `lua/paper_seasons.lua` 放进用户文件夹的 `lua/` 目录。
-2. 将 `theme/squirrel.custom.yaml` 中的配色合并到用户文件夹的 `squirrel.custom.yaml`。没有同名文件时可以直接复制。
-3. 参照 [方案示例](theme/schema.custom.yaml.example)，在当前输入方案的 `<方案 ID>.custom.yaml` 中追加一次 `lua_filter@*paper_seasons`。
-4. 在鼠须管菜单中选择「重新部署」，输入 `yinghua` 或 `fushi`，移动选词查看图案。
+## 安装方式
 
-首次配置或已有自定义方案时，请看[完整安装说明](INSTALL.md)，里面也有卸载步骤和可交给本机 AI 助手的安装提示词。
+### A 交给 AI 安装
 
-## 切换主题
+展开所选主题包，复制代码块中的指令，粘贴给能操作这台 Mac 的 AI 助手。助手可自行下载并校验主题包，备份后再合并配置。
 
-合集共用一份 Lua 脚本。切到雪见时，修改 `squirrel.custom.yaml` 中已有的两行，然后重新部署。
+<details>
+<summary>花信 · 复制安装指令</summary>
 
-```yaml
-  "style/color_scheme": paper_fuji
-  "style/color_scheme_dark": paper_fuji
+```text
+请在这台 Mac 上为鼠须管安装「纸上四时」花信 v1.0.0，只安装对应的装饰字体。
+
+使用我提供的原始 ZIP，或从项目的 GitHub Release 下载
+https://github.com/on-the-roof/squirrel-paper-seasons/releases/download/v1.0.0/paper-seasons-sakura-1.0.0.zip
+先核对 SHA-256，必须与下列值一致，校验失败就停止。
+33f93e9c075df390eb5f223de1ee7f885712d175bdf08cca118f4d91eb0432c5
+
+1. 确认 macOS 13 及以上、鼠须管支持 Lua、用户文件夹和当前方案 ID。解压到临时目录，阅读 INSTALL.md，检查 Lua 和配置。只执行本次安装，不上传个人文件，不读取词库内容。
+2. 列出改动范围，先把将修改的文件备份到用户文件夹外，记录新增项。保留现有方案、个人词库、快捷键、编号和其他过滤器，不改 build/ 或鼠须管程序。
+3. 安装包内装饰字体，放置 lua/paper_seasons.lua。只合并包内所需的主题块到 squirrel.custom.yaml，将 style/color_scheme 和 style/color_scheme_dark 都设为 paper_sakura。只在当前方案启用一次 lua_filter@*paper_seasons，不重复创建 patch 或覆盖原有过滤器。
+4. 重新部署，核对配色、选词图案和上屏结果，说明改了什么、备份位置及恢复方法。遇到权限不足、冲突或无法确定目标时先停止并说明。无法观察候选栏时明确列出待确认项。
 ```
 
-切回花信时，将两处都改为 `paper_sakura`。两款在系统深色外观下也保持白底。若一项用普通配色、另一项用纸上四时，两边都会关闭图案。
+</details>
 
-## 兼容性
+<details>
+<summary>雪见 · 复制安装指令</summary>
 
-在 Apple Silicon Mac 上使用[官方鼠须管 1.1.2](https://github.com/rime/squirrel/releases/tag/1.1.2) 验证，无需修改鼠须管程序或另装 Lua 插件。主题依赖包内的装饰字体和 Lua 脚本。
+```text
+请在这台 Mac 上为鼠须管安装「纸上四时」雪见 v1.0.0，只安装对应的装饰字体。
 
-| 测试环境 | 验证结果 |
-| --- | --- |
-| 真机 · 万象拼音（定制方案） | 安装双主题合集，花信与雪见均可切换，已确认候选栏显示效果。 |
-| 隔离环境 · 原版朙月拼音、雾凇拼音、万象拼音（定制方案） | 三个包均通过部署、候选图案及上屏检查。朙月拼音使用干净配置。 |
+使用我提供的原始 ZIP，或从项目的 GitHub Release 下载
+https://github.com/on-the-roof/squirrel-paper-seasons/releases/download/v1.0.0/paper-seasons-fuji-1.0.0.zip
+先核对 SHA-256，必须与下列值一致，校验失败就停止。
+165193c713db2dc278ffc041e4643f63290ac6a43a6f2ac0f43e7a1086938ed1
 
-其他鼠须管版本、Intel Mac 和原版万象拼音尚未验证。本项目面向 macOS 鼠须管。
+1. 确认 macOS 13 及以上、鼠须管支持 Lua、用户文件夹和当前方案 ID。解压到临时目录，阅读 INSTALL.md，检查 Lua 和配置。只执行本次安装，不上传个人文件，不读取词库内容。
+2. 列出改动范围，先把将修改的文件备份到用户文件夹外，记录新增项。保留现有方案、个人词库、快捷键、编号和其他过滤器，不改 build/ 或鼠须管程序。
+3. 安装包内装饰字体，放置 lua/paper_seasons.lua。只合并包内所需的主题块到 squirrel.custom.yaml，将 style/color_scheme 和 style/color_scheme_dark 都设为 paper_fuji。只在当前方案启用一次 lua_filter@*paper_seasons，不重复创建 patch 或覆盖原有过滤器。
+4. 重新部署，核对配色、选词图案和上屏结果，说明改了什么、备份位置及恢复方法。遇到权限不足、冲突或无法确定目标时先停止并说明。无法观察候选栏时明确列出待确认项。
+```
 
-**依赖读音或辅助码选词的用户请留意**，图案会占用候选注释区，未选中词的注释会隐藏。示例中的下标编号可选，启用后会影响同一输入方案下的其他主题。
+</details>
 
-## 字体与许可
+<details>
+<summary>双主题包 · 复制安装指令</summary>
 
-正文推荐使用思源宋体，未安装时会回退到系统字体。下载包只附带自制的图案字体。
+```text
+请在这台 Mac 上为鼠须管安装「纸上四时」双主题包 v1.0.0，同时安装两款装饰字体，默认启用花信。
 
-原创代码、配置、图案与自制装饰字体采用 [MIT 许可](LICENSE)。外部字体保留各自的授权，详见[字体声明](FONT-NOTICES.md)。
+使用我提供的原始 ZIP，或从项目的 GitHub Release 下载
+https://github.com/on-the-roof/squirrel-paper-seasons/releases/download/v1.0.0/paper-seasons-duo-1.0.0.zip
+先核对 SHA-256，必须与下列值一致，校验失败就停止。
+b0f9a1f9a7461055b8ec1444208a9a70e573283b0c35c440201f7a9b9ce32fef
+
+1. 确认 macOS 13 及以上、鼠须管支持 Lua、用户文件夹和当前方案 ID。解压到临时目录，阅读 INSTALL.md，检查 Lua 和配置。只执行本次安装，不上传个人文件，不读取词库内容。
+2. 列出改动范围，先把将修改的文件备份到用户文件夹外，记录新增项。保留现有方案、个人词库、快捷键、编号和其他过滤器，不改 build/ 或鼠须管程序。
+3. 安装包内装饰字体，放置 lua/paper_seasons.lua。只合并包内所需的主题块到 squirrel.custom.yaml，将 style/color_scheme 和 style/color_scheme_dark 都设为 paper_sakura。只在当前方案启用一次 lua_filter@*paper_seasons，不重复创建 patch 或覆盖原有过滤器。
+4. 重新部署，核对配色、选词图案和上屏结果，说明改了什么、备份位置及恢复方法。遇到权限不足、冲突或无法确定目标时先停止并说明。无法观察候选栏时明确列出待确认项。
+```
+
+</details>
+
+### B 自己安装
+
+选择一个 ZIP 解压，先备份，再安装装饰字体、放置共用脚本、合并配色并启用过滤器。已有配置请勿整份覆盖。
+
+[五步安装指南](INSTALL.md) · [切换主题与升级](INSTALL.md#切换主题与升级) · [常见问题](INSTALL.md#常见问题) · [切回或卸载](INSTALL.md#切回或卸载)
+
+**依赖读音或辅助码选词时请留意**，图案会占用注释区，未选中词的注释会隐藏。
+
+<details>
+<summary>兼容性说明与测试范围</summary>
+
+无需修改鼠须管程序或另装 Lua 插件。主题包不含个人输入方案、词库或快捷短语。
+
+- **真机验收**　在 Apple Silicon Mac 上使用官方鼠须管 1.1.2，搭配万象拼音（个人配置）安装双主题包，确认两款均能切换，候选栏显示正常。
+- **隔离测试**　三个包均在雾凇拼音、朙月拼音（干净配置）和万象拼音（个人配置）中通过部署、图案和上屏检查。
+- **尚未验证**　原版万象拼音、Intel Mac 及其他鼠须管版本。
+
+</details>
+
+## 许可与反馈
+
+原创代码、配置、图案和自制装饰字体采用 [MIT 许可](LICENSE)。思源宋体可选，外部字体不随包分发。详见[字体声明](FONT-NOTICES.md)。
+
+[反馈问题](https://github.com/on-the-roof/squirrel-paper-seasons/issues)时请注明 macOS 和鼠须管版本、输入方案、主题及复现步骤。请勿上传个人词库或完整配置，截图请只保留使用示例文字的候选栏。
