@@ -56,11 +56,11 @@ macOS 13 及以上，推荐[官方鼠须管 1.1.2](https://github.com/rime/squir
 使用我提供的原始 ZIP，或从项目的 GitHub Release 下载
 https://github.com/on-the-roof/squirrel-paper-seasons/releases/download/v1.0.0/paper-seasons-sakura-1.0.0.zip
 先核对 SHA-256，必须与下列值一致，校验失败就停止。
-0337cc1a50c0bec0d060f6c9565d820ff3f4417d4572e180605bf0df6314a2ee
+a035dc27ba92836138548edc7a4f65c74b4f0bb7557db572158dd9629c9d31bb
 
 1. 确认 macOS 13 及以上、鼠须管支持 Lua、用户文件夹和当前方案 ID。解压到临时目录，阅读 INSTALL.md，检查 Lua 和配置。只执行本次安装，不上传个人文件，不读取词库内容。
 2. 列出改动范围，先把将修改的文件备份到用户文件夹外，记录新增项。保留现有方案、个人词库、快捷键、编号和其他过滤器，不改 build/ 或鼠须管程序。
-3. 安装包内装饰字体，放置 lua/paper_seasons.lua。只合并包内所需的主题块到 squirrel.custom.yaml，将 style/color_scheme 和 style/color_scheme_dark 都设为 paper_sakura。只在当前方案启用一次 lua_filter@*paper_seasons，不重复创建 patch 或覆盖原有过滤器。
+3. 安装包内装饰字体，放置 lua/paper_seasons.lua。只合并包内所需的主题块到 squirrel.custom.yaml，将 style/color_scheme 和 style/color_scheme_dark 都设为 paper_sakura。合并主题配置时，原样保留主题块中的十六进制颜色值及其前导零，禁止转换为十进制。尽量保留用户已有配置的格式和注释。只在当前方案启用一次 lua_filter@*paper_seasons，不重复创建 patch 或覆盖原有过滤器。
 4. 重新部署，核对配色、选词图案和上屏结果，说明改了什么、备份位置及恢复方法。遇到权限不足、冲突或无法确定目标时先停止并说明。无法观察候选栏时明确列出待确认项。
 ```
 
@@ -75,11 +75,11 @@ https://github.com/on-the-roof/squirrel-paper-seasons/releases/download/v1.0.0/p
 使用我提供的原始 ZIP，或从项目的 GitHub Release 下载
 https://github.com/on-the-roof/squirrel-paper-seasons/releases/download/v1.0.0/paper-seasons-fuji-1.0.0.zip
 先核对 SHA-256，必须与下列值一致，校验失败就停止。
-1e07042998d6e1905c86ca5b4ff4dfcc045ee5abcc2d67635594867ff0879e38
+d50b5cd9dd92506a7a31beb8f0abbeb844524a80a34c033ccb9296af58f73e94
 
 1. 确认 macOS 13 及以上、鼠须管支持 Lua、用户文件夹和当前方案 ID。解压到临时目录，阅读 INSTALL.md，检查 Lua 和配置。只执行本次安装，不上传个人文件，不读取词库内容。
 2. 列出改动范围，先把将修改的文件备份到用户文件夹外，记录新增项。保留现有方案、个人词库、快捷键、编号和其他过滤器，不改 build/ 或鼠须管程序。
-3. 安装包内装饰字体，放置 lua/paper_seasons.lua。只合并包内所需的主题块到 squirrel.custom.yaml，将 style/color_scheme 和 style/color_scheme_dark 都设为 paper_fuji。只在当前方案启用一次 lua_filter@*paper_seasons，不重复创建 patch 或覆盖原有过滤器。
+3. 安装包内装饰字体，放置 lua/paper_seasons.lua。只合并包内所需的主题块到 squirrel.custom.yaml，将 style/color_scheme 和 style/color_scheme_dark 都设为 paper_fuji。合并主题配置时，原样保留主题块中的十六进制颜色值及其前导零，禁止转换为十进制。尽量保留用户已有配置的格式和注释。只在当前方案启用一次 lua_filter@*paper_seasons，不重复创建 patch 或覆盖原有过滤器。
 4. 重新部署，核对配色、选词图案和上屏结果，说明改了什么、备份位置及恢复方法。遇到权限不足、冲突或无法确定目标时先停止并说明。无法观察候选栏时明确列出待确认项。
 ```
 
@@ -94,11 +94,11 @@ https://github.com/on-the-roof/squirrel-paper-seasons/releases/download/v1.0.0/p
 使用我提供的原始 ZIP，或从项目的 GitHub Release 下载
 https://github.com/on-the-roof/squirrel-paper-seasons/releases/download/v1.0.0/paper-seasons-duo-1.0.0.zip
 先核对 SHA-256，必须与下列值一致，校验失败就停止。
-b764e6dc2188aaf309bfe7c75b7849ff32388e4ef993fc1216ab3a520909269a
+8375d48275f036624ef1a509a174d04d5b82c2e264b539475f29c38dd98162c8
 
 1. 确认 macOS 13 及以上、鼠须管支持 Lua、用户文件夹和当前方案 ID。解压到临时目录，阅读 INSTALL.md，检查 Lua 和配置。只执行本次安装，不上传个人文件，不读取词库内容。
 2. 列出改动范围，先把将修改的文件备份到用户文件夹外，记录新增项。保留现有方案、个人词库、快捷键、编号和其他过滤器，不改 build/ 或鼠须管程序。
-3. 安装包内装饰字体，放置 lua/paper_seasons.lua。只合并包内所需的主题块到 squirrel.custom.yaml，将 style/color_scheme 和 style/color_scheme_dark 都设为 paper_sakura。只在当前方案启用一次 lua_filter@*paper_seasons，不重复创建 patch 或覆盖原有过滤器。
+3. 安装包内装饰字体，放置 lua/paper_seasons.lua。只合并包内所需的主题块到 squirrel.custom.yaml，将 style/color_scheme 和 style/color_scheme_dark 都设为 paper_sakura。合并主题配置时，原样保留主题块中的十六进制颜色值及其前导零，禁止转换为十进制。尽量保留用户已有配置的格式和注释。只在当前方案启用一次 lua_filter@*paper_seasons，不重复创建 patch 或覆盖原有过滤器。
 4. 重新部署，核对配色、选词图案和上屏结果，说明改了什么、备份位置及恢复方法。遇到权限不足、冲突或无法确定目标时先停止并说明。无法观察候选栏时明确列出待确认项。
 ```
 
