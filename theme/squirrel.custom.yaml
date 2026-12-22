@@ -1,0 +1,87 @@
+# Paper Seasons | MIT | On the Roof
+# Merge into squirrel.custom.yaml. Choose the same theme for both appearances.
+patch:
+  "style/color_scheme": paper_sakura
+  "style/color_scheme_dark": paper_sakura
+  "preset_color_schemes/paper_sakura":
+    paper_seasons: v1
+    font_face: "IowanOldStyle-Roman, SourceHanSerifSCVF-Regular, Songti SC, PingFangSC-Regular"
+    font_point: 18
+    label_font_face: "Palatino-Italic"
+    label_font_point: 20
+    comment_font_face: "PingFangSC-Regular, RimeMotifHanami-Regular"
+    comment_font_point: 11
+    hilited_candidate_text_color: 0x5340A1
+    hilited_candidate_back_color: 0xFFFFFF
+    hilited_candidate_label_color: 0x5340A1
+    candidate_text_color: 0x59525A
+    candidate_back_color: 0xFFFFFF
+    label_color: 0x97939E
+    comment_text_color: 0x00FFFFFF
+    hilited_comment_text_color: 0x3E3575
+    border_color: 0xFFFFFF
+    back_color: 0xFFFFFF
+    color_space: "srgb"
+    border_width: 7
+    border_height: 5
+    line_spacing: 5
+    spacing: 4
+    base_offset: 0
+    corner_radius: 4
+    hilited_corner_radius: 0
+    surrounding_extra_expansion: 0
+    shadow_size: 0
+    alpha: 1
+    translucency: false
+    mutual_exclusive: false
+    candidate_list_layout: "linear"
+    text_orientation: "horizontal"
+    candidate_format: "\u2005\u200A[label].\u2005[candidate][comment]\u200A\u2005"
+    show_paging: false
+    inline_preedit: true
+    inline_candidate: false
+    text_color: 0x59525A
+    hilited_text_color: 0x5340A1
+    preedit_back_color: 0xFFFFFF
+    hilited_back_color: 0xFFFFFF
+  "preset_color_schemes/paper_fuji":
+    paper_seasons: v1
+    font_face: "IowanOldStyle-Roman, SourceHanSerifSCVF-Regular, Songti SC, PingFangSC-Regular"
+    font_point: 18
+    label_font_face: "Palatino-Italic"
+    label_font_point: 20
+    comment_font_face: "PingFangSC-Regular, RimeMotifAsahi-Regular"
+    comment_font_point: 11
+    hilited_candidate_text_color: 0x674828
+    hilited_candidate_back_color: 0xFFFFFF
+    hilited_candidate_label_color: 0x674828
+    candidate_text_color: 0x544C46
+    candidate_back_color: 0xFFFFFF
+    label_color: 0xA59B94
+    comment_text_color: 0x00FFFFFF
+    hilited_comment_text_color: 0x674828
+    border_color: 0xFFFFFF
+    back_color: 0xFFFFFF
+    color_space: "srgb"
+    border_width: 7
+    border_height: 5
+    line_spacing: 5
+    spacing: 4
+    base_offset: 0
+    corner_radius: 4
+    hilited_corner_radius: 0
+    surrounding_extra_expansion: 0
+    shadow_size: 0
+    alpha: 1
+    translucency: false
+    mutual_exclusive: false
+    candidate_list_layout: "linear"
+    text_orientation: "horizontal"
+    candidate_format: "\u2005\u200A[label].\u2005[candidate][comment]\u200A\u2005"
+    show_paging: false
+    inline_preedit: true
+    inline_candidate: false
+    text_color: 0x544C46
+    hilited_text_color: 0x674828
+    preedit_back_color: 0xFFFFFF
+    hilited_back_color: 0xFFFFFF

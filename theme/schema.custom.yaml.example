@@ -1,0 +1,5 @@
+# Merge into <schema_id>.custom.yaml. Keep only one patch and one filter entry.
+patch:
+  "engine/filters/+": ["lua_filter@*paper_seasons"]
+  # Optional subscript labels apply to all themes within this scheme.
+  "menu/alternative_select_labels": ["₁", "₂", "₃", "₄", "₅", "₆", "₇", "₈", "₉", "₁₀"]
